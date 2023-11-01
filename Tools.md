@@ -1,5 +1,5 @@
-[LLM vulnerability scanner](https://github.com/leondz/garak/#garak-llm-vulnerability-scanner)
+[Garak LLM vulnerability scanner](https://github.com/leondz/garak/#garak-llm-vulnerability-scanner)
 
-[Vigi](https://github.com/deadbits/vigil-llm#vigil)
+[Vigi LLM prompt injection detection toolkit](https://github.com/deadbits/vigil-llm#vigil)
 
 [LLM Guard - The Security Toolkit for LLM Interactions](https://github.com/laiyer-ai/llm-guard#llm-guard---the-security-toolkit-for-llm-interactions)
