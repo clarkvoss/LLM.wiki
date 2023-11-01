@@ -1,0 +1,1 @@
+![Large language models (LLMs) in medicine.](https://www.nature.com/articles/s43856-023-00370-1/figures/1)
