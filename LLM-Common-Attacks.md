@@ -10,6 +10,35 @@ Lack of access control on LLM APIs refers to a security vulnerability where ther
 ## Hallucination Attacks
 Fabricating non-existent facts to cheat users without perception.
 
+## Server-Side Request Forgery
+Server-Side Request Forgery (SSRF) is a vulnerability that allows an attacker to induce a server to send arbitrary web requests on their behalf. This becomes problematic because, through SSRF, the server may inadvertently expose access to internal networks, hosts, or services that wouldn't otherwise be publicly available.
+
 ## Indirect Prompt Injection
 Attacks involve an attacker secretly manipulating the input to make it do something that the user does not expect. These generally occur when using additional plugins, or feeding the LLM information that comes from a third party.
 
+## Cross-Site Scripting
+(XSS) is an attack in which an attacker injects malicious executable scripts into the code of a trusted application or website. Attackers often initiate an XSS attack by sending a malicious link to a user and enticing the user to click it.
+
+## Arbitrary Plugin Invocation
+LLM plugins can have insecure inputs and insufficient
+access control. This lack of application control makes
+them easier to exploit and can result in consequences like
+remote code execution.
+
+## Sensitive Information Disclosure
+LLMs may inadvertently reveal confidential data in its
+responses, leading to unauthorized data access, privacy
+violations, and security breaches. Its crucial to implement
+data sanitization and strict user policies to mitigate this.
+
+## Excessive Agency
+Excessive agency vulnerabilities enabling harmful actions due to unexpected LLM outputs, caused by excessive functionality, permissions, or autonomy.
+
+## Exfiltration of Chat History
+Instructing ChatGPT to render images and append information to the URL (Image Markdown Injection), or by tricking a user to click a hyperlink.
+
+## Model Theft
+This involves unauthorized access, copying, or exfiltration
+of proprietary LLM models. The impact includes
+economic losses, compromised competitive advantage,
+and potential access to sensitive information.
