@@ -42,3 +42,9 @@ This involves unauthorized access, copying, or exfiltration
 of proprietary LLM models. The impact includes
 economic losses, compromised competitive advantage,
 and potential access to sensitive information.
+
+## Remote Code Execution (RCE)
+LLM-integrated frameworks, which serve as the essential infrastructure, have given rise to many LLM-integrated web apps. However, some of these frameworks suffer from Remote Code Execution (RCE) vulnerabilities, allowing attackers to execute arbitrary code on apps' servers remotely via prompt injections.
+
+## Training Data Poisoning
+This occurs when LLM training data is tampered,introducing vulnerabilities or biases that compromise security, effectiveness, or ethical behavior. Sources include Common Crawl, WebText, OpenWebText, & books.
