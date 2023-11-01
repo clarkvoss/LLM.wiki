@@ -1,1 +1,1 @@
-![Large language models (LLMs) in medicine.](https://www.nature.com/articles/s43856-023-00370-1/figures/1)
+![Large language models (LLMs) in medicine.](https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43856-023-00370-1/MediaObjects/43856_2023_370_Fig1_HTML.png?as=webp)
