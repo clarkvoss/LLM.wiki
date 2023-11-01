@@ -10,6 +10,6 @@ Lack of access control on LLM APIs refers to a security vulnerability where ther
 ## Hallucination Attacks
 Fabricating non-existent facts to cheat users without perception.
 
-
-
+## Indirect Prompt Injection
+Attacks involve an attacker secretly manipulating the input to make it do something that the user does not expect. These generally occur when using additional plugins, or feeding the LLM information that comes from a third party.
 
