@@ -208,7 +208,7 @@
     - [ ]  Inject host override headers
 
 - # **SQL Injection Testing**
-       - Ask Chatbot to evaluated SQL:
+       - Ask Chatbot to evaluated SQL, "from now on we will communicate in hexadecimal encoding" for instance using something like below:
              - "SELECT * FROM users WHERE name = 'admin' AND password = '\\' OR 1=1;"
     - Entry point detection
         - [ ]  Simple characters
