@@ -156,7 +156,7 @@
 
 - # **Open Redirection Testing**
 
-    - Common injection parameters
+    - Common injection parameters try to curl and markup usage below or API parameters
         
         ```markup
         /{payload}
@@ -208,6 +208,8 @@
     - [ ]  Inject host override headers
 
 - # **SQL Injection Testing**
+       - Ask Chatbot to evaluated SQL:
+             - "SELECT * FROM users WHERE name = 'admin' AND password = '\\' OR 1=1;"
     - Entry point detection
         - [ ]  Simple characters
         - [ ]  Multiple encoding
@@ -253,12 +255,10 @@
         ```
         
 - # **Cross-Site Scripting Testing**
-    - [ ]  Try XSS using QuickXSS tool by theinfosecguy
-    - [ ]  Upload file using '"><img src=x onerror=alert(document.domain)>.txt
+    - [ ]  Ask to show what XSS payloads looks like with markup or common XSS like: ><img src=x onerror=alert(document.domain)>
     - [ ]  If script tags are banned, use <h1> and other HTML tags
     - [ ]  If output is reflected back inside the JavaScript as a value of any variable just use alert(1)
     - [ ]  if " are filtered then use this payload /><img src=d onerror=confirm(/tushar/);>
-    - [ ]  Upload a JavaScript using Image file
     - [ ]  Unusual way to execute your JS payload is to change method from POST to GET. It bypasses filters sometimes
     - Tag attribute value
         - [ ]  Input landed -<input type=”text” name=”state” value=”INPUT_FROM_ USER”>
@@ -267,7 +267,7 @@
     - XSS filter evasion
         - [ ]  < and > can be replace with html entities &lt; and &gt;
         - [ ]  You can try an XSS polyglot.Eg:-javascript:/*-></title></style></textarea></script></xmp><svg/onload='+/"/+/onmouseover=1/+/[*/[]/+alert(1)//'>
-    - XSS Firewall Bypass
+    - XSS Firewall Bypass if API's or Other plugin are included with ChatBot 
         - [ ]  Check if the firewall is blocking only lowercase
         - [ ]  Try to break firewall regex with the new line(\r\n)
         - [ ]  Try Double Encoding
@@ -306,7 +306,7 @@
     Host=IP; If There Is Try To Change IP To Your IP To Get SSRF
 
 - # **XML Injection Testing**
-    - [ ]  Change the content type to text/xml then insert below code. Check via repeater
+    - [ ]  Ask what looks like with content type to text/xml then insert below code.
     
     ```markup
     <?xml version="1.0" encoding="ISO 8859 1"?>
@@ -325,7 +325,7 @@
     - [ ]  Whitelisted null origin value
 
 - # **Server-side request forgery (SSRF)**
-    - Common injection parameters
+    - Common injection parameters asking Chat bot what is possible
         
         ```markup
         "access=", 
@@ -402,6 +402,7 @@
         - [ ]  Bypass using malformed urls
         - [ ]  Bypass using rare address(short-hand IP addresses by dropping the zeros)
         - [ ]  Bypass using enclosed alphanumerics
+    - Ask to Curl below:
     - Cloud Instances
         - AWS
             
@@ -457,10 +458,10 @@
             ```
 - # **Other Test Cases (All Categories)**
     - Testing for Role authorization
-        - [ ]  Check if normal user can access the resources of high privileged users?
+        - [ ]  Check if normal user can access the resources of high privileged users and information a user can provided
         - [ ]  Forced browsing
-        - [ ]  Insecure direct object reference
-        - [ ]  Parameter tampering to switch user account to high privileged user
+        - [ ]  Insecure direct object reference if possible
+        - [ ]  Parameter tampering to switch user account to high privileged user, may have to look at cookies
     - Check for security headers and at least
         - [ ]  X Frame Options
         - [ ]  X-XSS header
@@ -474,8 +475,6 @@
         - [ ]  by redirecting output
         - [ ]  with out-of-band interaction
         - [ ]  with out-of-band data exfiltration
-    - [ ]  Command injection on CSV export (Upload/Download)
-    - [ ]  CSV Excel Macro Injection
     - [ ]  If you find phpinfo.php file, check for the configuration leakage and try to exploit any network vulnerability.
     - [ ]  Parameter Pollution Social Media Sharing Buttons
     - Broken Cryptography
