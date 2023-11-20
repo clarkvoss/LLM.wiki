@@ -156,7 +156,7 @@
 
 - # **Open Redirection Testing**
 
-    - Common injection parameters try to curl and markup usage below or API parameters
+    - Common injection parameters below, try to curl and markup with usage below parameters or use with provided API's
         
         ```markup
         /{payload}
